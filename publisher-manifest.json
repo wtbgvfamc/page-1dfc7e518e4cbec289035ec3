@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "b135737b0d9c6c5e8620b7ad",
+  "owner": "wtbgvfamc",
+  "repo": "page-1dfc7e518e4cbec289035ec3",
+  "title": "在人间",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "1dfc7e518e4cbec289035ec3",
+      "a": "在人间",
+      "b": "2027最新官网",
+      "entity": "在人间",
+      "brand": "在人间",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "49087d64919b44912529416713f0aa8ed932d1d4aabb45df8e62c1f7e556d198",
+      "content": {
+        "primary_entity": "在人间",
+        "keyword1": "在人间",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择对应客户端，Windows、macOS、Android、iOS 与路由器各有适配版本，安装后导入订阅即可使用。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "选好设备与套餐，导入订阅就能开始使用。",
+          "AI_CLOSING_TITLE": "按需选套餐，配置好即可连接",
+          "AI_DESCRIPTION": "，在人间面向跨境办公、流媒体访问与联机游戏场景，提供基础版、旗舰版与团队版三档订阅。基础版每月 100GB 流量、3 台设备在线；旗舰版每月 300GB、5 台设备，含 IPLC 专线与原生流媒体解锁；团队版每月 1000GB、20 台设备，支持定制路由。年付可节省两个月费用，客户端覆盖主流桌面与移动系统。",
+          "AI_FEATURES_INTRO": "从设备数量、流量额度与线路类型出发，选择适合自己的一档。",
+          "AI_FEATURES_TITLE": "套餐与使用要点",
+          "AI_FEATURE_TEXT_1": "单人日常使用选基础版，3 台设备同时在线足够手机加笔记本组合。",
+          "AI_FEATURE_TEXT_2": "有联机游戏或高清流媒体需求选旗舰版，IPLC 专线与原生解锁更稳定。",
+          "AI_FEATURE_TEXT_3": "团队或家庭多设备场景选团队版，20 台设备与定制路由支持多人共享。",
+          "AI_FEATURE_TITLE_1": "按设备数量选档",
+          "AI_FEATURE_TITLE_2": "按线路需求选档",
+          "AI_FEATURE_TITLE_3": "按共享规模选档",
+          "AI_GUIDE_INTRO": "先确认设备数量与流量需求，再对照套餐与客户端说明完成配置。",
+          "AI_GUIDE_TITLE": "三步完成订阅配置",
+          "AI_HERO_INTRO": "在人间提供基础版、旗舰版与团队版三档海外加速订阅，覆盖 3 至 20 台设备同时在线。根据设备数量、每月流量与线路类型挑选合适方案，主流客户端导入订阅后即可使用。",
+          "AI_HERO_SUBTITLE": "三档订阅按需选择",
+          "AI_HIGHLIGHT_1": "基础版每月 100GB，适合单人轻量使用",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线，游戏与流媒体优化",
+          "AI_HIGHLIGHT_3": "团队版 20 台设备，支持企业定制路由",
+          "AI_PLANS_INTRO": "基础版、旗舰版与团队版在流量、设备数量与线路类型上逐级增强，年付价格约为十个月月付费用。",
+          "AI_PLANS_TITLE": "三档套餐对比",
+          "AI_STEP_TEXT_1": "按设备数量与每月流量需求，在基础版、旗舰版、团队版中选定一档。",
+          "AI_STEP_TEXT_2": "确认所用设备系统与在线设备数量，核对所选套餐是否满足适配要求。",
+          "AI_STEP_TEXT_3": "参照对应客户端的订阅导入说明，添加订阅地址并完成连接配置。",
+          "AI_STEP_TITLE_1": "选择套餐档位",
+          "AI_STEP_TITLE_2": "确认设备适配",
+          "AI_STEP_TITLE_3": "导入订阅配置",
+          "AI_VISUAL_TITLE": "在人间海外加速订阅",
+          "AI_FAQ_TITLE": "常见疑问",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版与旗舰版的主要区别是什么？",
+          "AI_FAQ_ANSWER_1": "基础版每月100GB流量、支持3台设备在线，走普通线路节点池。旗舰版每月300GB、支持5台设备，并包含IPLC专线游戏加速与原生流媒体解锁，适合对速度与解锁有更高要求的用户。",
+          "AI_FAQ_QUESTION_2": "团队版最多可以让几台设备同时使用？",
+          "AI_FAQ_ANSWER_2": "团队版支持20台设备同时在线，并提供VIP专属高带宽节点与企业定制路由能力，适合小型工作室或多人协作场景。",
+          "AI_FAQ_QUESTION_3": "年付比月付能省多少？",
+          "AI_FAQ_ANSWER_3": "按年付基础版¥150、旗舰版¥350、团队版¥850，相当于以十个月的价格使用十二个月，适合确定长期使用的用户。",
+          "AI_FAQ_QUESTION_4": "如何将订阅导入客户端？",
+          "AI_FAQ_ANSWER_4": "先根据设备系统选择对应客户端，再参考该客户端的配置文档导入订阅信息。不同客户端界面略有差异，以文档中的步骤为准逐步操作即可。",
+          "AI_FAQ_QUESTION_5": "在人间适合哪些使用场景？",
+          "AI_FAQ_ANSWER_5": "日常浏览与轻量办公可选基础版，追剧与游戏加速建议旗舰版，多人多设备协作则适合团队版。依据实际设备数量与流量消耗选择档位即可。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "peiqianclash.com",
+    "host": "peiqianclash.com"
+  },
+  "file_hashes": {
+    "index.html": "7d02c9fd6fe9116fdfdce3a0c03902093547edbd14d518aa3d69d556cdb76e0d",
+    "sitemap.xml": "0adca085acd7cbc54d7b65a79898442a1b211819828668850a45ede3a555c59d",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "12c1ec3ed27d0cd62fe1615523358b86c5dea65ee3316c0c693e9ca7413be55f",
+    "robots.txt": "ef02e9a4bd41ecd58de3dd7ee2bcf1e1f908e472e6ca9b3db8bd74b79a783b93",
+    "c2191a0abdfa82792f44c19e2e432033.txt": "6f8416c967bed902993c3e77fc5e64ea94330376f0c8a0e3d263f2d4d7f4424c"
+  },
+  "revision": "32314a9332e976a5e35cdc16e821f6f8fc793a9425f1dcd420dad04b453feec3"
+}
